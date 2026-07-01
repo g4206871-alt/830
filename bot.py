@@ -1,7 +1,7 @@
 import telebot
 from telebot import types
 
-TOKEN = "8909171601:AAEzKbJCHqtLzQpk8Cwcndr2BCDIVTWdXmg"
+TOKEN = "8909171601:AAFwhWHZxZLUSNxN05Ya9IBJTwSYIuxP-6k"
 SITE_URL = "https://kaleidoscopic-chebakia-8f5bd4.netlify.app"
 PHONE = "+93792696278"
 TELEGRAM_USERNAME = "Shirzad_208"
